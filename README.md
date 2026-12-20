@@ -6,9 +6,11 @@
 </picture></a>
 </div>
 
-### Estagiário em desenvolvimento back-end
+### `$ whoami` · Sobre mim
 
-Desenvolvo em C# com .NET e em Java. Trabalho com SQL Server e XML e uso Git e Azure no dia a dia.
+Sou o Thales, **estagiário em desenvolvimento back-end**. No dia a dia, programo em C# com .NET e em Java, trabalho com dados no SQL Server e lido com arquivos XML.
+
+Por aqui, minhas contribuições viram comida pra cobrinha. Todo dia, o GitHub Actions roda um script em Python que lê meu calendário e gera a animação que você vê mais abaixo.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.png">

@@ -8,9 +8,9 @@
 
 ### `$ whoami` · Sobre mim
 
-Sou o Thales, **estagiário em desenvolvimento back-end**. No dia a dia, programo em C# com .NET e em Java, trabalho com dados no SQL Server e lido com arquivos XML.
+Sou o Thales, **estagiário em desenvolvimento back-end**. Desenvolvo aplicações em **C# com .NET** e uso Git para versionar o código.
 
-Por aqui, minhas contribuições viram comida pra cobrinha. Todo dia, o GitHub Actions roda um script em Python que lê meu calendário e gera a animação que você vê mais abaixo.
+Nos meus projetos pessoais, também trabalho com automação. Neste perfil, por exemplo, configurei o GitHub Actions para atualizar diariamente as estatísticas de contribuição.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.png">

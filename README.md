@@ -1,8 +1,10 @@
+<div>
 <a href="https://github.com/thlsdevloper"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal.gif">
   <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.gif">
   <img width="100%" src="./assets/terminal-light.gif" alt="Thales Santos — @thlsdevloper">
 </picture></a>
+</div>
 
 ### Estagiário em desenvolvimento back-end
 
@@ -36,6 +38,7 @@ Desenvolvo em C# com .NET e em Java. Trabalho com SQL Server e XML e uso Git e A
 
 ### `$ contato`
 
+<div>
 <a href="https://www.linkedin.com/in/thales-santos-85b279321/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/linkedin.png">
   <source media="(prefers-color-scheme: light)" srcset="./assets/linkedin-light.png">
@@ -46,3 +49,4 @@ Desenvolvo em C# com .NET e em Java. Trabalho com SQL Server e XML e uso Git e A
   <source media="(prefers-color-scheme: light)" srcset="./assets/email-light.png">
   <img width="150" src="./assets/email-light.png" alt="Enviar e-mail">
 </picture></a>
+</div>

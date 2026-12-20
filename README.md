@@ -8,9 +8,9 @@
 
 ### `$ whoami` · Sobre mim
 
-Sou o Thales, **estagiário em desenvolvimento back-end**. Desenvolvo aplicações em **C# com .NET** e uso Git para versionar o código.
+Sou o Thales, **estagiário em desenvolvimento back-end**. Desenvolvo aplicações em **C# com .NET**.
 
-Nos meus projetos pessoais, também trabalho com automação. Neste perfil, por exemplo, configurei o GitHub Actions para atualizar diariamente as estatísticas de contribuição.
+Bem vindo ao meu perfil
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/skills.png">

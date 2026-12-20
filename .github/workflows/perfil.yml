@@ -1,0 +1,27 @@
+name: Atualizar perfil
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+jobs:
+  perfil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 profile_data.py
+      - name: Salvar dados públicos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/stats.svg assets/snake.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "Atualizar perfil e contribuições"
+          git push

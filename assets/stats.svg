@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="122" viewBox="0 0 960 122">
+<rect width="960" height="122" rx="12" fill="#071917"/>
+<g font-family="monospace" fill="#56efb5">
+<text text-anchor="middle" x="120" y="56" font-size="36" font-weight="bold">13</text>
+<text text-anchor="middle" x="120" y="91" fill="#ccede4" font-size="18">Contribuições</text>
+<path d="M240 25v72" stroke="#24524b"/>
+<text text-anchor="middle" x="360" y="56" font-size="36" font-weight="bold">5</text>
+<text text-anchor="middle" x="360" y="91" fill="#ccede4" font-size="18">Dias ativos</text>
+<path d="M480 25v72" stroke="#24524b"/>
+<text text-anchor="middle" x="600" y="56" font-size="36" font-weight="bold">0</text>
+<text text-anchor="middle" x="600" y="91" fill="#ccede4" font-size="18">Repos públicos</text>
+<path d="M720 25v72" stroke="#24524b"/>
+<text text-anchor="middle" x="840" y="56" font-size="36" font-weight="bold">0</text>
+<text text-anchor="middle" x="840" y="91" fill="#ccede4" font-size="18">Estrelas</text></g></svg>

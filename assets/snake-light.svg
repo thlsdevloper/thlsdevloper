@@ -315,14 +315,14 @@
 </rect>
 <rect x="881" y="59" width="14" height="14" rx="3" fill="#dcece7">
 </rect>
-<rect x="898" y="59" width="14" height="14" rx="3" fill="#198460">
-<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.42779;1" values="#198460;#dcece7;#198460"/>
+<rect x="898" y="59" width="14" height="14" rx="3" fill="#52ba95">
+<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.42779;1" values="#52ba95;#dcece7;#52ba95"/>
 </rect>
 <rect x="898" y="76" width="14" height="14" rx="3" fill="#96d8bf">
 <animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.43052;1" values="#96d8bf;#dcece7;#96d8bf"/>
 </rect>
-<rect x="881" y="76" width="14" height="14" rx="3" fill="#198460">
-<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.43324;1" values="#198460;#dcece7;#198460"/>
+<rect x="881" y="76" width="14" height="14" rx="3" fill="#52ba95">
+<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.43324;1" values="#52ba95;#dcece7;#52ba95"/>
 </rect>
 <rect x="864" y="76" width="14" height="14" rx="3" fill="#dcece7">
 </rect>
@@ -528,8 +528,8 @@
 </rect>
 <rect x="898" y="93" width="14" height="14" rx="3" fill="#dcece7">
 </rect>
-<rect x="898" y="110" width="14" height="14" rx="3" fill="#04543e">
-<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.71390;1" values="#04543e;#dcece7;#04543e"/>
+<rect x="898" y="110" width="14" height="14" rx="3" fill="#198460">
+<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.71390;1" values="#198460;#dcece7;#198460"/>
 </rect>
 <rect x="881" y="110" width="14" height="14" rx="3" fill="#dcece7">
 </rect>

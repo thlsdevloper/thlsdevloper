@@ -9,7 +9,14 @@ USER = "thlsdevloper"
 ASSETS = Path("assets")
 BASE = f"https://github.com/{USER}"
 API = f"https://api.github.com/users/{USER}"
-GREEN = "#56efb5"
+THEMES = {
+    "": dict(bg="#071917", line="#21534a", accent="#56efb5", label="#ccede4",
+             cells=["#16312e", "#155744", "#198769", "#32bc86", "#56efb5"],
+             body=["#fff4aa","#8affc7","#56efb5","#48d7a4","#3bc797","#30b787","#20a476","#188868"]),
+    "-light": dict(bg="#f4faf8", line="#c4dfd7", accent="#006b53", label="#284940",
+                   cells=["#dcece7","#96d8bf","#52ba95","#198460","#04543e"],
+                   body=["#075444","#06725a","#098467","#129572","#25a482","#42b792","#5cc6a5","#78d2b3"]),
+}
 
 
 def get(url):
@@ -18,20 +25,20 @@ def get(url):
         return response.read().decode()
 
 
-def canvas(height):
+def canvas(height, theme):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="960" height="{height}" viewBox="0 0 960 {height}">
-<rect width="960" height="{height}" rx="12" fill="#071917"/>
-<g font-family="monospace" fill="{GREEN}">'''
+<rect x="1" y="1" width="958" height="{height-2}" rx="15" fill="{theme['bg']}" stroke="{theme['line']}" stroke-width="2"/>
+<g font-family="monospace" fill="{theme['accent']}">'''
 
 
-def stats(values):
-    out = [canvas(122)]
+def stats(values, theme):
+    out = [canvas(122, theme)]
     for i, (title, value) in enumerate(values):
         x = 120 + i * 240
         if i:
-            out.append(f'<path d="M{x-120} 25v72" stroke="#24524b"/>')
+            out.append(f"""<path d="M{x-120} 25v72" stroke="{theme['line']}"/>""")
         out.append(f'<text text-anchor="middle" x="{x}" y="56" font-size="36" font-weight="bold">{value}</text>')
-        out.append(f'<text text-anchor="middle" x="{x}" y="91" fill="#ccede4" font-size="18">{title}</text>')
+        out.append(f"""<text text-anchor="middle" x="{x}" y="91" fill="{theme['label']}" font-size="18">{title}</text>""")
     return "\n".join(out) + "</g></svg>"
 
 
@@ -51,12 +58,12 @@ def calendar():
     return days
 
 
-def snake(days):
-    colors = ["#16312e", "#155744", "#198769", "#32bc86", GREEN]
+def snake(days, theme):
+    colors = theme["cells"]
     start = min(days) - timedelta(days=(min(days).weekday()+1) % 7)
     width = (max(days)-start).days // 7 + 1
     left = (960 - width*17 + 3)//2
-    out = [canvas(166)]
+    out = [canvas(166, theme)]
     points = []
     for row in range(7):
         indices = range(width) if not row % 2 else reversed(range(width))
@@ -74,11 +81,11 @@ def snake(days):
             points.append(f"{x} {y}")
     route = ";".join(["-20 25"] + points + ["980 127"])
     for i in reversed(range(8)):
-        shade = ["#fff4aa","#8affc7","#56efb5","#48d7a4","#3bc797","#30b787","#20a476","#188868"][i]
+        shade = theme["body"][i]
         out.append(f'<g transform="translate(-20 25)"><animateTransform attributeName="transform" type="translate" values="{route}" dur="20s" begin="{i*0.054:.3f}s" repeatCount="indefinite"/>')
         out.append(f'<rect width="15" height="15" rx="5" fill="{shade}"/>')
         if i == 0:
-            out.append('<path d="M4 5h2v3H4zM10 5h2v3h-2z" fill="#071917"/>')
+            out.append(f"""<path d="M4 5h2v3H4zM10 5h2v3h-2z" fill="{theme['bg']}"/>""")
         out.append("</g>")
     return "\n".join(out) + "</g></svg>"
 
@@ -114,8 +121,9 @@ def main():
     head, rest = md.read_text(encoding="utf8").split("<!-- projects -->")
     _, tail = rest.split("<!-- /projects -->")
     md.write_text(head+"<!-- projects -->\n"+projects(repos)+"\n<!-- /projects -->"+tail, encoding="utf8")
-    (ASSETS/"stats.svg").write_text(stats(values),encoding="utf8")
-    (ASSETS/"snake.svg").write_text(snake(days),encoding="utf8")
+    for suffix, theme in THEMES.items():
+        (ASSETS/f"stats{suffix}.svg").write_text(stats(values, theme),encoding="utf8")
+        (ASSETS/f"snake{suffix}.svg").write_text(snake(days, theme),encoding="utf8")
 
 
 if __name__ == "__main__":

@@ -8,7 +8,7 @@
 
 ### `$ whoami` · Sobre mim
 
-Sou o Thales, **estagiário em desenvolvimento back-end**. Desenvolvo aplicações em **C# com .NET**.
+Sou o Thales, **estagiário em desenvolvimento back-end**.
 
 Bem vindo ao meu perfil
 

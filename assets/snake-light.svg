@@ -108,7 +108,8 @@
 <rect x="915" y="25" width="14" height="14" rx="3" fill="#04543e">
 <animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.14402;1" values="#04543e;#dcece7;#04543e"/>
 </rect>
-<rect x="915" y="42" width="14" height="14" rx="3" fill="#dcece7">
+<rect x="915" y="42" width="14" height="14" rx="3" fill="#198460">
+<animate attributeName="fill" dur="20s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.14674;1" values="#198460;#dcece7;#198460"/>
 </rect>
 <rect x="898" y="42" width="14" height="14" rx="3" fill="#dcece7">
 </rect>

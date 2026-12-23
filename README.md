@@ -21,6 +21,7 @@ Bem vindo ao meu perfil
 ### `$ projetos` · Projetos em destaque
 
 <!-- projects -->
+- [**alerta-redmine**](https://github.com/thlsdevloper/alerta-redmine) · C#
 - [**Terminal do perfil**](https://github.com/thlsdevloper/thlsdevloper) · Python e GitHub Actions para atualizar estatísticas e animar o calendário de contribuições.
 <!-- /projects -->
 
